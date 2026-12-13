@@ -525,3 +525,64 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* ============ Trip planner: any origin, any destination ============ */
+.ticket { overflow: visible; }
+.ticket-route { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 8px; padding: 14px 14px 12px; }
+.route-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.route-field span { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.route-field .dest-select { width: 100%; font-size: 15px; }
+.swap-btn {
+  width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--signal); color: var(--ink);
+  display: grid; place-items: center; box-shadow: 0 4px 10px -6px var(--ink); margin-bottom: 4px; flex: none;
+}
+.swap-btn:hover { filter: brightness(1.05); transform: rotate(180deg); transition: transform .3s var(--ease); }
+.swap-btn svg { width: 18px; height: 18px; }
+.ticket-foot { flex-wrap: wrap; }
+.ticket-foot b { color: var(--ink); }
+.party-ctl { display: inline-flex; align-items: center; gap: 8px; }
+.route-note {
+  margin: -4px 4px 0; display: flex; gap: 8px; align-items: flex-start; font-size: 13px;
+  color: var(--pandan); background: var(--pandan-soft); border-radius: var(--r-sm); padding: 9px 11px;
+}
+.route-note svg { width: 16px; height: 16px; flex: none; margin-top: 1px; }
+.route-note.is-warn { color: #8a5a00; background: #fdf1d3; }
+.seg-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.seg-row .seg { flex: 0 0 auto; min-width: 72px; }
+.fine.left { text-align: left; margin-top: 8px; }
+.chips + .btn, .chips { row-gap: 8px; }
+.trip-budget .chip { padding: 8px 12px; }
+
+/* corridor extras */
+.st.is-selected .st-card { box-shadow: inset 0 0 0 2px var(--laterite), var(--shadow-card); }
+.st.is-selected .st-node { background: var(--laterite); border-color: var(--laterite); }
+.st.is-terminus .st-name { color: var(--ink); }
+.fit { grid-column: 1 / -1; font-size: 12.5px; font-weight: 700; display: inline-flex; gap: 5px; align-items: center; }
+.fit svg { width: 14px; height: 14px; flex: none; }
+.fit.is-fit { color: var(--pandan); }
+.fit.is-off { color: #8a5a00; }
+.hit { grid-column: 1 / -1; font-size: 12.5px; color: var(--ink); }
+.best-tag.is-quiet { background: var(--platform); color: var(--muted); }
+.st-stop small { white-space: nowrap; }
+
+/* empty states and notes */
+.empty {
+  margin: 14px 20px; display: flex; gap: 12px; align-items: flex-start; background: #fff; border-radius: var(--r-md);
+  box-shadow: var(--shadow-card); padding: 14px; font-size: 13.5px; color: var(--text);
+}
+.empty svg { width: 22px; height: 22px; flex: none; color: var(--ink); margin-top: 1px; }
+.empty b { font-family: var(--font-display); font-size: 15px; color: var(--ink); display: block; }
+.empty p { margin: 4px 0 0; color: var(--muted); }
+.dropped { font-size: 12.5px; color: var(--muted); margin: -4px 0 14px 60px; padding-left: 14px; }
+.interest-line span { background: var(--pandan-soft); }
+.swap-note b { font-weight: 700; }
+.btn:disabled { background: #b9c3cc; box-shadow: none; }
+.btn-ink:disabled:hover { background: #b9c3cc; }
+.tl-content b { color: var(--ink); }
+
+@media (max-width: 480px) {
+  .ticket-route { grid-template-columns: 1fr; }
+  .swap-btn { justify-self: center; transform: rotate(90deg); }
+  .swap-btn:hover { transform: rotate(270deg); }
+  .seg-row .seg { min-width: 0; flex: 1 1 22%; }
+}
