@@ -2,19 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Singgah — Break your ETS journey in Johor</title>
-  <meta name="description" content="Singgah turns an ETS train ticket into a confident stopover in small Johor towns, connecting visitors with local leisure and educational operators who confirm visits on WhatsApp." />
+  <meta name="description" content="Singgah turns an ETS train trip from JB Sentral into a confident stopover in small Johor towns, connecting visitors with local leisure and educational operators who confirm visits on WhatsApp." />
+  <meta name="theme-color" content="#0f3d5e" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='11' fill='%2313324f'/%3E%3Cpath d='M8 27h24' stroke='%23f0b429' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M14 27V17a6 6 0 0 1 12 0v10' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='17' r='2.4' fill='%23b9472a'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='11' fill='%230f3d5e'/%3E%3Cpath d='M8 27h24' stroke='%23f5b82e' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M14 27V17a6 6 0 0 1 12 0v10' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='17' r='2.4' fill='%23d9532f'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#visitor">Skip to the app</a>
   <div class="stage">
     <!-- Story / narration column -->
-    <aside class="story" aria-label="Demo story">
+    <aside class="story" aria-label="Demo walkthrough">
       <div class="brand">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
           <rect x="1" y="1" width="38" height="38" rx="11" fill="var(--ink)"/>
@@ -32,16 +34,12 @@
 
       <div class="story-nav">
         <button class="btn btn-ghost" id="prevStep" type="button" aria-label="Previous step">Back</button>
-        <span class="step-count" id="stepCount">1 / 6</span>
+        <span class="step-count" id="stepCount" aria-live="polite">1 / 6</span>
         <button class="btn btn-ink" id="nextStep" type="button">Next step</button>
       </div>
+      <button class="btn btn-ghost btn-wide" id="autoPlay" type="button" aria-pressed="false">▶ Auto-play</button>
 
-      <button class="brief-trigger" id="openBrief" type="button">
-        <span>Pitch &amp; Impact Brief</span>
-        <span class="brief-pill">JIC 2026 · PS4</span>
-      </button>
-
-      <p class="disclaimer">Interactive mockup for Johor Innovation Challenge 2026 (Team JohorGo). Real photos via Wikimedia Commons (CC); operators and train times are illustrative. Use ← → keys to navigate.</p>
+      <p class="disclaimer">Interactive mockup · Team JohorGo, Future Ready Johor Innovation Challenge 2026. Arrow keys step through the story. Tap any numbered pin on the map.</p>
     </aside>
 
     <!-- Mobile tab switcher -->
@@ -52,60 +50,15 @@
 
     <!-- Visitor screen -->
     <section class="device-col" data-pane="visitor" aria-label="Visitor app">
-      <p class="device-label" id="visitorLabel">Visitor · Aisyah, travelling KL → JB</p>
+      <p class="device-label" id="visitorLabel">Visitor · Aisyah, departing JB Sentral</p>
       <div class="screen screen-visitor" id="visitor"></div>
     </section>
 
     <!-- Operator screen -->
     <section class="device-col is-hidden-mobile" data-pane="operator" aria-label="Operator WhatsApp">
-      <p class="device-label">Operator · Pak Ali, Kluang (WhatsApp)</p>
+      <p class="device-label" id="operatorLabel">Operator · Pak Ali, Kluang (WhatsApp)</p>
       <div class="screen screen-wa" id="operator"></div>
     </section>
-  </div>
-
-  <!-- Judge & Pitch Brief Modal -->
-  <div class="modal-backdrop" id="briefModal" hidden>
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="briefTitle">
-      <div class="modal-head">
-        <div>
-          <h2 id="briefTitle">Singgah — Pitch &amp; Impact Brief</h2>
-          <p>Johor Innovation Challenge 2026 · Problem Statement 4 (Connecting Visitors in Johor)</p>
-        </div>
-        <button type="button" class="icon-btn" id="closeBrief" aria-label="Close brief">✕</button>
-      </div>
-      <div class="modal-body">
-        <div class="kpi-grid">
-          <div class="kpi"><b>4 ETS Towns</b><span>Segamat, Labis, Kluang, Kulai</span></div>
-          <div class="kpi"><b>30 sec</b><span>Voice-to-listing AI onboarding</span></div>
-          <div class="kpi"><b>0% Fee</b><span>100% spend stays with families</span></div>
-          <div class="kpi"><b>0 Hardware</b><span>No sensors or special data API</span></div>
-        </div>
-
-        <h3>Why Singgah beats generic directories</h3>
-        <table class="cmp-table">
-          <thead>
-            <tr><th>Feature</th><th>Visit Johor / Maps</th><th>Singgah</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Timed to ETS train arrivals &amp; departures</td><td>No</td><td><b>Yes (built-in buffer)</b></td></tr>
-            <tr><td>Small operators without websites or English</td><td>Often missing</td><td><b>30s BM voice → EN listing</b></td></tr>
-            <tr><td>Guaranteed open / slot available</td><td>Guessed hours</td><td><b>1-tap WhatsApp confirm</b></td></tr>
-            <tr><td>Rain-aware last-mile adaptation</td><td>No</td><td><b>Auto indoor swap</b></td></tr>
-          </tbody>
-        </table>
-
-        <h3>Judging Criteria Alignment</h3>
-        <ul class="criteria-list">
-          <li><b>Problem &amp; Impact:</b> Fixes pass-through tourism along the newly electrified KL–JB ETS corridor; channels RM120–170 per stopover directly to small leisure &amp; educational operators.</li>
-          <li><b>Solution &amp; Technology:</b> Mobile web app + Gemini AI voice-to-listing + MET Malaysia open weather API + published KTMB timetables + WhatsApp confirmation.</li>
-          <li><b>Feasibility &amp; Privacy:</b> Zero hardware, zero partner-API dependency, PDPA-conscious (no visitor tracking or stored payment cards). Pilot: 10 operators in Kluang &amp; Segamat.</li>
-          <li><b>Team JohorGo:</b> Web/Cybersecurity (App &amp; Privacy) · Mechanical/Research (Corridor &amp; Impact) · Architecture (Last-Mile Spatial UX &amp; Visuals).</li>
-        </ul>
-
-        <h3>Real Photo Attributions (Wikimedia Commons)</h3>
-        <ul class="credits-list" id="creditsList"></ul>
-      </div>
-    </div>
   </div>
 
   <script src="data.js"></script>

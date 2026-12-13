@@ -1,66 +1,76 @@
 # Singgah — Submission Pack (Team JohorGo)
 
 > [!IMPORTANT]
-> Deadline: **end of 15 Dec 2026**. Video ≤ 3 min, **English only** (not mixed), link must be public/unlisted. All operators and people in the mockup are **fictional** (required by the FAQ).
+> Deadline: **end of 15 Dec 2026**. Video ≤ 3 min, **English only**, link must be public or unlisted. Everything in the mockup is **fictional or illustrative**: operators, owners, prices, hours, voice notes, forecasts and train times. No real people's personal data is used.
 
 ---
 
-## 1. Message for the WhatsApp group
+## 1. Problem statement (≤100 words)
 
-> Hi guys! After reading the official FAQ properly, here's the plan 👇
->
-> **What the challenge actually needs:** no hardware, no working app required. We submit: problem (≤100 words), solution (≤250 words), roles, and a **3-min English video showing a digital mockup**. Judges score 4 equal criteria (Problem & Impact, Solution, Feasibility, Team). "Generic" = 3/5, "specific & convincing" = 5/5, so we need ONE sharp idea.
->
-> **Our idea: Singgah — "Break your ETS journey."** 🚆
-> Thousands ride ETS through Johor towns (Segamat, Labis, Kluang, Kulai…) and never get off. Singgah turns a KL→JB ticket into a 3–4 hour stopover: the app plans a visit to small local leisure & educational operators (workshops, farms, crafts) around the real train times and the weather, and the operator confirms the visit with **one tap on WhatsApp**. Operators join by sending a **30-sec voice note** — AI turns it into an English listing. Built on Lion's idea, sharpened into one story.
->
-> **Roles:**
-> • **Me (web/cyber):** build the clickable mockup + data privacy section
-> • **Lion's:** problem research & numbers (why ETS riders skip small towns, why operators are invisible online), comparison vs Visit Johor
-> • **Doaa (architecture):** station-to-shop walking routes / last-mile ideas + feedback on design, video visuals
-> • **All:** if possible, ask 2–3 real small operators or ETS travellers one question: *"Would you use this?"* — even 3 quotes boost our score a lot.
->
-> **Timeline:** 12 Dec mockup v1 → 13 Dec feedback + script → 14 Dec record video → 15 Dec submit (early!). I'll share the mockup link soon 🙌
+Visitors ride the ETS line through Johor's small towns — Kulai, Kluang, Labis and Segamat — and almost never get off. The small leisure and learning operators there, such as kopi roasters, kuih makers, batik studios and farms, run on WhatsApp and word of mouth. They have no English listings and no time for marketing. Visitors cannot tell whether a shop is open, how far it is from the platform, or whether they will make their next train. Towns lose visitors, and operators lose income.
+
+## 2. Solution (≤250 words)
+
+**Singgah** turns an ETS ride from JB Sentral into a planned stopover in a small Johor town.
+
+**For visitors:** pick a town, how long you can stop (2–4 hours), your group size and your interests. Singgah ranks the stops on your line by fit. Each operator is timed to the actual train arrival and the next departure. A station-to-shop map shows the shaded walk or e-hailing route from the gate. If rain is forecast, an outdoor visit is swapped for an indoor workshop. Visitors request a slot, receive a confirmed pass with a code for the gate, and leave a review.
+
+**For operators:** no app and no website. An operator sends a 30-second voice note in Malay or English on WhatsApp. AI turns it into a bilingual listing with price, duration, distance and a perk. The operator approves with one tap. Visit requests arrive on WhatsApp and are confirmed with one tap, and the visitor's pass updates live.
+
+**Why it works:** it answers the three reasons people skip small towns: uncertainty, the last mile and timing. It also removes the operators' biggest barrier, digital skills.
+
+**Privacy and fairness:** no personal data beyond the trip is collected. The platform takes 0% commission, and visitors pay operators directly.
+
+**Feasibility:** a mobile web app. Weather would come from MET Malaysia open data and timings from published KTMB timetables; the prototype mocks both. No sensors, no partner APIs. The pilot starts with ten operators around Kluang and Segamat.
 
 ---
 
-## 2. Problem statement (≤100 words) — *draft, 91 words*
-
-Since the ETS reached JB Sentral, visitors travel through Johor's small towns — Segamat, Labis, Kluang, Kulai — without stopping. Small leisure and educational operators there, such as craft workshops, farms and heritage tours, stay invisible: they run on WhatsApp and word of mouth, rarely have English listings, and cannot afford marketing. Visitors, in turn, don't know what is near the station, whether it is open, how to get there, or if they will make their next train. The result: tourism spending concentrates in JB, while small-town operators miss steady visitors.
-
-## 3. Solution (≤250 words) — *draft, 236 words*
-
-**Singgah** ("to stop by") is a mobile web app that turns an ETS ticket into a short, confident stopover in a small Johor town.
-
-**For visitors:** enter your ETS trip (e.g. KL Sentral → JB Sentral) and interests. Singgah suggests towns along the line where you can stop for 2–5 hours, showing experiences near the station, last-mile directions, and the next train back onto your route. The plan adapts to the weather — if rain is forecast, outdoor farm visits swap for indoor workshops. Visitors send a visit request; nothing is "guessed open".
-
-**For operators:** no app, no website. An operator sends a 30-second voice note in Malay or English on WhatsApp. AI turns it into a clear English listing (what you do, price, hours, how to get there from the station), which the operator approves. Visit requests arrive on WhatsApp and are confirmed with one tap, so visitors only see confirmed slots.
-
-**Why it works:** it fixes the three reasons people don't stop — uncertainty (open? bookable?), last-mile (how do I get there?) and timing (will I make my train?) — while removing the operators' biggest barrier: digital skills.
-
-**Technology:** mobile web app; generative AI (Gemini) for voice-to-listing and itinerary planning; MET Malaysia open weather data; published KTMB timetables; WhatsApp-style messaging. No sensors, no special data access.
-
-**Pilot:** 10 operators around Kluang and Segamat stations, measured by stopovers booked and operator income.
-
-## 4. Roles (for the form)
+## 3. Team and roles (for the form)
 
 | Member | Role |
 |---|---|
-| You | Product & tech lead — mockup/prototype, AI flow, data privacy |
-| Lion's | Research & impact lead — problem evidence, operator research, market comparison |
-| Doaa | Experience design lead — last-mile routes, station-area mapping, visual design & video |
+| Abdulrahman Sheikh | Web & Cybersecurity — mockup build, technical flow, privacy by design |
+| Jun Qi | Mechanical / Research — corridor and SME research, impact framing, solution walkthrough and video script |
+| Doaa | Architecture — last-mile spatial UX and station-to-shop wayfinding |
 
-**AI tools used (declare in form):** Gemini (research, voice-to-listing concept), Antigravity AI coding agent (mockup build), image generation for mockup visuals.
+**AI tools declaration — fill in before submitting:** list every AI tool the team used and for what (for example: code generation for the mockup, copy drafting, translation check). The team must confirm this list is accurate. Do not submit with this line unchanged.
 
 ---
 
-## 5. Video script (3:00, English)
+## 4. Video script (3:00, English)
 
-| Time | Scene | Voice-over |
+| Time | Scene (what to record) | Voice-over |
 |---|---|---|
-| 0:00–0:20 | ETS train passing small-town station | "Every day, ETS trains carry visitors through Segamat, Labis and Kluang. Almost nobody gets off." |
-| 0:20–0:50 | Problem slide: 4 root causes + quotes from operators | "Small workshops and farms near these stations are invisible online. Visitors don't know what's open, how to get there, or if they'll catch the next train." |
-| 0:50–1:40 | **Mockup — visitor:** Aisyah enters KL→JB, picks "crafts, coffee" → Singgah suggests 3h 20m in Kluang → rain plan swaps farm for batik → sends request | "Meet Singgah. Aisyah is going to JB. Singgah shows she can stop in Kluang for three hours and still make her train…" |
-| 1:40–2:15 | **Mockup — operator:** Pak Ali's WhatsApp: voice note → AI listing → approve; visit request → tap ✅ → Aisyah's plan turns "Confirmed" | "Pak Ali has never built a website. He sends a 30-second voice note. AI writes his listing. When Aisyah books, he confirms with one tap." |
-| 2:15–2:40 | Feasibility: tech stack, no sensors, pilot Kluang + Segamat, metrics | "No hardware, no special data. A 10-operator pilot around two stations…" |
-| 2:40–3:00 | Team + closing | "We're Team JohorGo. Singgah — break your journey, discover Johor." |
+| 0:00–0:20 | ETS train at a small-town station | "Every day, ETS trains carry visitors past small towns like Kluang and Segamat. Almost nobody gets off." |
+| 0:20–0:45 | Problem slide: operators on WhatsApp, no English listings | "Small workshops and farms are invisible online. Visitors can't tell if they're open, how far they are, or if they'll catch the next train." |
+| 0:45–1:30 | **Visitor app:** trip screen → choose Kluang, 3–4 hours, crafts and food → corridor ranks stops | "Meet Aisyah. She's riding from JB Sentral. Singgah ranks the towns on her line by her time window and interests." |
+| 1:30–2:00 | **Plan and map:** Kluang plan, walking map, rain switch swaps farm for batik | "Each stop is timed to her train. The map shows the shaded walk from the gate. When rain is forecast, the plan swaps to an indoor workshop." |
+| 2:00–2:25 | **Operator:** voice note → AI listing → approve → request → one-tap confirm | "Pak Ali has never built a website. He sends a 30-second voice note. AI writes his listing. When Aisyah books, one tap confirms it." |
+| 2:25–2:45 | Pass confirmed + review | "Aisyah gets a confirmed pass with a code for the gate, and leaves a review after her visit." |
+| 2:45–3:00 | Team and closing | "We're Team JohorGo. Singgah: break your journey, discover Johor." |
+
+Recording tip: use **Auto-play** in the app for a clean take, then re-record any step that needs a closer shot.
+
+---
+
+## 5. Before you submit (checklist)
+
+- [ ] Problem ≤100 words and solution ≤250 words (counts are in section 6)
+- [ ] AI tools declaration completed in section 3
+- [ ] Photo credits: add each Wikimedia Commons file page and licence for the seven photos in `img/`. Do not submit without them.
+- [ ] Video is English only, 3:00 or less, and shows the mockup, not a working backend
+- [ ] Video link is unlisted or public, and the link works in a private browser window
+- [ ] Mockup link: the GitHub Pages or Netlify URL of this repo (or the `singgah_mockup.html` file if the form accepts files)
+
+---
+
+## 6. Word counts
+
+Counted with `wc -w` on the text above. Re-check after any edit.
+
+| Section | Words | Limit |
+|---|---|---|
+| Problem statement | 83 | ≤100 |
+| Solution | 244 | ≤250 |
+
+_Counted in this version. If you edit the text, count again before submitting._
