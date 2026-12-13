@@ -7,7 +7,7 @@
 
 ## 1. Problem statement (≤100 words)
 
-Visitors ride the ETS line through Johor every day and almost never get off. Towns along the line have leisure and learning operators, such as kopi roasters, kuih makers, batik studios and farms, who run on WhatsApp and word of mouth. They have no English listings and no time for marketing. Visitors cannot tell whether a shop is open, how far it is from the station, or whether they will make their next train. Stops are lost, and operators lose income.
+Johor targets 12 million tourists in 2026, worth an estimated RM42.48 billion. Yet towns on the ETS line, such as Kluang, Labis and Segamat, see few stopovers. We found no public visitor data for these stations. The root causes are simple: local operators, such as kopi roasters, kuih makers and batik studios, run on WhatsApp with no English listings, and visitors cannot tell whether a shop is open, how far it is from the station, or whether they will catch the next train. Each lost stop costs the town income and the operator a customer.
 
 ## 2. Solution (≤250 words)
 
@@ -25,6 +25,18 @@ Visitors ride the ETS line through Johor every day and almost never get off. Tow
 
 ---
 
+## 2b. Impact, feasibility and stakeholders (for the form, if asked)
+
+**Context figures (state sources, not our estimates):** Johor recorded about 10.63 million visitor arrivals in 2025 and is targeting 12 million tourists in 2026 with an estimated RM42.48 billion economic impact. Figures vary by how visitors are counted. Sources: [The Star, Johor eyeing 12 million visitors (May 2026)](https://www.thestar.com.my/news/nation/2026/05/04/johor-eyeing-12-million-visitors-rm4248bil-in-tourism-receipts-this-year) and [Johor Tourism, Nearly 80% of visitors from Singapore](https://tourism.johor.gov.my/?p=15056).
+
+**Pilot targets (our targets, to test):** 10 operators in Kulai, Kluang, Labis and Segamat; 3 months; a measured rise in stopover requests from the ETS line. Track requests, confirmed visits and review ratings. Record weather swaps and no-shows.
+
+**Stakeholders:** local operators (listing, voice-note onboarding), visitors (booking and reviews), KTMB (published timetables, with permission), MET Malaysia (open weather data), and Johor tourism and local councils (promotion and pilot support).
+
+**Feasibility:** a mobile web app with no sensors and no partner APIs in the prototype. Phase 1, pilot listings by WhatsApp. Phase 2, English listings and the booking flow. Phase 3, expansion to more towns once the pilot results are in.
+
+---
+
 ## 3. Team and roles (for the form)
 
 | Member | Role |
@@ -39,17 +51,7 @@ Visitors ride the ETS line through Johor every day and almost never get off. Tow
 
 ## 4. Video script (3:00, English)
 
-| Time | Scene (what to record) | Voice-over |
-|---|---|---|
-| 0:00–0:20 | ETS train at a small-town station | "Every day, ETS trains carry visitors past small towns like Kluang and Segamat. Almost nobody gets off." |
-| 0:20–0:45 | Problem slide: operators on WhatsApp, no English listings | "Small workshops and farms are invisible online. Visitors can't tell if they're open, how far they are, or if they'll catch the next train." |
-| 0:45–1:30 | **Visitor app:** trip screen → from JB Sentral to Segamat, 3–4 hours, crafts and food → corridor ranks stops | "Meet Aisyah. She's riding from JB Sentral to Segamat. She can pick any station on the line. Singgah ranks the stops in between by her time window and interests." |
-| 1:30–2:00 | **Plan and map:** Segamat plan, walking map, rain switch swaps the riverside walk for an indoor workshop | "Each stop is timed to her train. The map shows the shaded walk from the gate. When rain is forecast, the plan swaps to an indoor workshop." |
-| 2:00–2:25 | **Operator:** voice note → AI listing → approve → request → one-tap confirm | "Pak Ali has never built a website. He sends a 30-second voice note. AI writes his listing. When Aisyah books, one tap confirms it." |
-| 2:25–2:45 | Pass confirmed + review | "Aisyah gets a confirmed pass with a code for the gate, and leaves a review after her visit." |
-| 2:45–3:00 | Team and closing | "We're Team JohorGo. Singgah: break your journey, discover Johor." |
-
-Recording tip: use **Auto-play** in the app for a clean take, then re-record any step that needs a closer shot. Record the trip on a route that matches the voice-over. Check the screen shows the same stop names as the script.
+Full script, timings and judging map: [singgah_video_script.md](singgah_video_script.md).
 
 ---
 
@@ -60,6 +62,7 @@ Recording tip: use **Auto-play** in the app for a clean take, then re-record any
 - [ ] Photo credits: add each Wikimedia Commons file page and licence for the seven photos in `img/`. Do not submit without them.
 - [ ] Video is English only, 3:00 or less, and shows the mockup, not a working backend
 - [ ] Video route, stop names and operator names on screen match the voice-over (Aisyah, JB Sentral → Segamat, Pak Ali)
+- [ ] Confirm the entry form rules (video length, file types, written document) after signing in at the submit page; they could not be read publicly
 - [ ] Video link is unlisted or public, and the link works in a private browser window
 - [ ] Mockup link: the GitHub Pages or Netlify URL of this repo (or the `singgah_mockup.html` file if the form accepts files)
 
@@ -71,7 +74,7 @@ Counted with `wc -w` on the text above. Re-check after any edit.
 
 | Section | Words | Limit |
 |---|---|---|
-| Problem statement | 81 | ≤100 |
+| Problem statement | 95 | ≤100 |
 | Solution | 238 | ≤250 |
 
 _Counted in this version. If you edit the text, count again before submitting._
