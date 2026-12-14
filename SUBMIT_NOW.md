@@ -27,7 +27,19 @@ The submit page asks for a sign-in email code. Only a team member can do that st
 
 > Claude Code (Anthropic): code generation and editing for the mockup (HTML, CSS and JavaScript), and drafting of the written submission text. All content was reviewed by the team. Operator names, prices, hours, weather and train times are fictional.
 
-**Photo credits (REQUIRED, still missing):** the seven photos in `img/` (batik, farm, heritage, kopi, kuih, nature, platform) need the Wikimedia Commons file page, the author and the licence. Take these from your original downloads. The files carry no source metadata. If any credit cannot be found before the deadline, replace that photo with one your team owns.
+**Photo credits (fill the author and link, then tick):** titles and licences below were recovered from the team's earlier build (commit `61a63cb`). The author and Commons file link could not be confirmed online, so check each one on commons.wikimedia.org or in your original downloads.
+
+| File | Title (as recorded) | Licence (as recorded) | Commons link | Author | Done |
+|---|---|---|---|---|---|
+| `img/platform.jpg` | KTM ETS Class 93 Butterworth | CC BY-SA 4.0 | ____ | ____ | ☐ |
+| `img/kopi.jpg` | Kluang Hailam Toast kopitiam | CC BY-SA 4.0 | ____ | ____ | ☐ |
+| `img/batik.jpg` | Drawing Malaysian Batik | CC BY 2.0 | ____ | ____ | ☐ |
+| `img/farm.jpg` | Pineapple Plantation | CC BY-SA 4.0 | ____ | ____ | ☐ |
+| `img/kuih.jpg` | Nyonya Kuih in Different Colour | CC BY-SA 4.0 | ____ | ____ | ☐ |
+| `img/nature.jpg` | Waterfall in Belumut Mountain, Kluang | CC BY-SA 4.0 | ____ | ____ | ☐ |
+| `img/heritage.jpg` | Kuda Kepang Semanjung Johor | CC BY-SA 4.0 | ____ | ____ | ☐ |
+
+If a credit cannot be confirmed before the deadline, replace that photo with one your team owns and update `data.js`.
 
 ## Step 3 — Video
 - Script: `singgah_video_script.md` (3:00, English).
